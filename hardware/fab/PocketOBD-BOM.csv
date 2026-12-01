@@ -1,0 +1,17 @@
+Item,Designator,Qty,Manufacturer,Manufacturer Part Number,Description,Package,Type,Assembly
+1,C1,1,Panasonic,EEE-FK1H470P,"47uF 50V, Aluminium electrolytic, damps hot-plug ringing",SMD electrolytic 6.3x7.7 mm,SMD,Assemble
+2,C2,1,Samsung Electro-Mechanics,CL31B105KBHNNNE,"1uF 50V X7R, Regulator input bypass",1206,SMD,Assemble
+3,C3,1,Samsung Electro-Mechanics,CL31A226KPHNNNE,"22uF 10V X5R, Regulator output cap",1206,SMD,Assemble
+4,"C4,C5,C6",3,Samsung Electro-Mechanics,CL21B104KBCNNNC,"100nF capacitor, X7R 50 V",0805,SMD,Assemble
+5,D1,1,onsemi,SS14,"SS14, Reverse polarity protection (any 40 V 1 A SMA Schottky fits)",SMA (DO-214AC),SMD,Assemble
+6,D2,1,Vishay,SMBJ22CA-E3/52,"SMBJ22CA, Bidirectional TVS, 22 V standoff, load-dump clamp (any SMBJ22CA fits: Bourns, Diodes SMBJ22CA-13-F, ST SMBJ22CA-TR, Littelfuse)",SMB (DO-214AA),SMD,Assemble
+7,D3,1,Diodes Incorporated,1N5819HW-7-F,"1N5819HW, Stops USB 5 V back-feeding the car side",SOD-123,SMD,Assemble
+8,D4,1,Texas Instruments,ESD2CAN24DBZRQ1,"ESD2CAN24, CAN bus ESD protection, SOT-23 (onsemi NUP2105LT1G and Nexperia PESD2CAN are pin-compatible)",SOT-23,SMD,Assemble
+9,F1,1,Bourns,MF-MSMF030-2,"0.3A/30V PTC, Resettable fuse, 1812",1812,SMD,Assemble
+10,R1,1,Yageo,RC0805FR-07100KL,"100k 1%, Battery divider top",0805,SMD,Assemble
+11,R2,1,Yageo,RC0805FR-0722KL,"22k 1%, Battery divider bottom (16 V -> 2.9 V)",0805,SMD,Assemble
+12,R3,1,Yageo,RC0805FR-0710KL,"10k, Keeps the transceiver in standby while the ESP32 sleeps",0805,SMD,Assemble
+13,U1,1,RECOM,R-78K5.0-0.5,"R-78K5.0-0.5, 5 V 0.5 A SIP-3 buck, 6.5-36 V in, 78xx pin-out (Mornsun K7805-500R3 or Murata OKI-78SR-5/1.5-W36-C also fit)",SIP-3 vertical (through-hole),THT,Assemble
+14,U2,1,Microchip,MCP2562-E/SN,"MCP2562-E/SN, CAN transceiver, 5 V bus side, 3.3 V logic, standby with bus wake-up",SOIC-8,SMD,Assemble
+15,J1,1,Any,OBD-II 16-pin male to open-wire pigtail cable,"OBD-II pigtail, Wires from OBD-II pins 14, 6, 5, 4, 16",Wire pads,THT,Do not assemble (customer fits)
+16,U3,1,Seeed Studio,XIAO ESP32-C5,"XIAO ESP32-C5, Mount on 2.54 mm pin headers (male on XIAO, female or direct on PCB)",XIAO module on 2.54 mm headers,THT,Do not assemble (customer fits)

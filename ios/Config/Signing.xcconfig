@@ -1,0 +1,11 @@
+// Code signing for PocketOBD.
+// Don't edit this file: put your own Apple team in Config/Local.xcconfig (git-ignored), e.g.
+//
+//   DEVELOPMENT_TEAM = ABCDE12345
+//   PRODUCT_BUNDLE_IDENTIFIER = com.yourname.pocketobd
+//
+// Find your team ID in Xcode > Settings > Accounts, or in your Apple Developer membership page.
+DEVELOPMENT_TEAM =
+PRODUCT_BUNDLE_IDENTIFIER = com.example.pocketobd
+
+#include? "Local.xcconfig"

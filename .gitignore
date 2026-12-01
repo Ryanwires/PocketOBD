@@ -1,0 +1,18 @@
+# Private, per-person settings (copy the .example / see the wiki)
+firmware/PocketOBD/secrets.h
+ios/Config/Local.xcconfig
+
+# Build outputs
+ios/build/
+firmware/build/
+firmware/PocketOBD/build/
+
+# KiCad local state
+hardware/*-backups/
+hardware/fp-info-cache
+hardware/*.kicad_prl
+hardware/images/route.svg
+
+# Editor / OS clutter
+.DS_Store
+xcuserdata/

@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "PocketOBD")(type "KiCad")(uri "${KIPRJMOD}/PocketOBD.pretty")(options "")(descr "PocketOBD project footprints"))
+)

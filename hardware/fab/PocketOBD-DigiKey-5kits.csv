@@ -1,0 +1,18 @@
+Manufacturer Part Number,Manufacturer,Quantity,Customer Reference
+MF-MSMF030-2,Bourns,5,PocketOBD F1
+SS14,onsemi,5,PocketOBD D1
+SMBJ22CA-E3/52,Vishay,5,PocketOBD D2
+EEE-FK1H470P,Panasonic,5,PocketOBD C1
+CL31B105KBHNNNE,Samsung Electro-Mechanics,10,PocketOBD C2
+R-78K5.0-0.5,RECOM,5,PocketOBD U1
+CL31A226KPHNNNE,Samsung Electro-Mechanics,10,PocketOBD C3
+1N5819HW-7-F,Diodes Incorporated,5,PocketOBD D3
+ESD2CAN24DBZRQ1,Texas Instruments,5,PocketOBD D4
+MCP2562-E/SN,Microchip,5,PocketOBD U2
+CL21B104KBCNNNC,Samsung Electro-Mechanics,20,"PocketOBD C4,C5,C6"
+RC0805FR-0710KL,Yageo,10,PocketOBD R3
+RC0805FR-07100KL,Yageo,10,PocketOBD R1
+RC0805FR-0722KL,Yageo,10,PocketOBD R2
+100010048,Seeed Technology,5,PocketOBD U3
+PPTC071LFBN-RC,Sullins Connector Solutions,10,PocketOBD XIAO female header 1x7
+PRPC040SAAN-RC,Sullins Connector Solutions,2,PocketOBD XIAO male header 1x40 (snap off 7s)
